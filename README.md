@@ -1,9 +1,9 @@
 # Verba — Voice Assistant
 
-A voice assistant with a FastAPI backend and a vanilla HTML/CSS/JS frontend.
+A chatbot with a FastAPI backend and a vanilla HTML/CSS/JS frontend.
 **No API keys required** — everything runs locally or through free, keyless services.
 
-Pipeline: browser mic → faster-whisper (speech-to-text, local) → Ollama (chat, local LLM) → pyttsx3 (speech out, fully offline).
+Pipeline: browser mic → faster-whisper (speech-to-text, local) → Ollama (chat, local LLM) → pyttsx3 (text-to-speech, fully offline).
 
 ## Prerequisites
 
