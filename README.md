@@ -1,4 +1,4 @@
-# Verba — Voice Assistant
+# Verba — AI Voice Assistant
 
 A chatbot with a FastAPI backend and a vanilla HTML/CSS/JS frontend.
 **No API keys required** — everything runs locally or through free, keyless services.
